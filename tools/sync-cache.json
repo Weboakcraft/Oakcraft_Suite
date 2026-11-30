@@ -35,23 +35,6 @@
   "versionNamePattern": null,
   "workflow": null
  },
- "590124037": {
-  "iconPaths": [
-   "res/BW.xml",
-   "res/BW.xml",
-   "res/BW.xml",
-   "res/BW.xml",
-   "res/BW.xml",
-   "res/BW.xml",
-   "res/BW.xml"
-  ],
-  "label": "ATTENDANCE",
-  "package": "in.oakcraft.attendance",
-  "versionCode": "13",
-  "versionName": "1.0.13",
-  "versionNamePattern": "1.0.{run}",
-  "workflow": "android.yml"
- },
  "636935741": {
   "color": null,
   "iconPaths": [
@@ -103,5 +86,22 @@
   "versionName": "1.0.29",
   "versionNamePattern": null,
   "workflow": null
+ },
+ "811553254": {
+  "iconPaths": [
+   "res/BW.xml",
+   "res/BW.xml",
+   "res/BW.xml",
+   "res/BW.xml",
+   "res/BW.xml",
+   "res/BW.xml",
+   "res/BW.xml"
+  ],
+  "label": "ATTENDANCE",
+  "package": "in.oakcraft.attendance",
+  "versionCode": "14",
+  "versionName": "1.0.14",
+  "versionNamePattern": "1.0.{run}",
+  "workflow": "android.yml"
  }
 }
