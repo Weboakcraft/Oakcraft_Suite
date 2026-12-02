@@ -57,6 +57,17 @@
       "web": "https://weboakcraft.github.io/oc_return_management/"
     },
     {
+      "id": "daily-working",
+      "name": "Daily Tracker",
+      "desc": "Track_Daily_Employees_Working_Report",
+      "package": "in.oakcraft.dailytracker",
+      "repo": "Weboakcraft/Daily_Working",
+      "asset": "^(?!.*(?:debug|testing)).+\\.apk$",
+      "icon": "icons/daily-working.png",
+      "color": "#0F1729",
+      "web": "https://weboakcraft.github.io/Daily_Working/"
+    },
+    {
       "id": "media-application",
       "name": "Lumen",
       "desc": "Application",
