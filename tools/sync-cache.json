@@ -90,20 +90,6 @@
   "versionNamePattern": "1.0.{run}",
   "workflow": "android.yml"
  },
- "820994801": {
-  "iconPaths": [
-   "res/mipmap-anydpi-v26/ic_launcher.xml",
-   "res/mipmap-anydpi-v26/ic_launcher.xml",
-   "res/mipmap-anydpi-v26/ic_launcher.xml",
-   "res/mipmap-anydpi-v26/ic_launcher.xml"
-  ],
-  "label": "LEVQORA",
-  "package": "in.oakcraft.crm",
-  "versionCode": "29936565",
-  "versionName": "1.1.20261202.160",
-  "versionNamePattern": null,
-  "workflow": null
- },
  "821783120": {
   "color": null,
   "iconPaths": [
@@ -120,6 +106,20 @@
   "package": "in.oakcraft.dailytracker",
   "versionCode": "5",
   "versionName": "1.5.0",
+  "versionNamePattern": null,
+  "workflow": null
+ },
+ "835672842": {
+  "iconPaths": [
+   "res/mipmap-anydpi-v26/ic_launcher.xml",
+   "res/mipmap-anydpi-v26/ic_launcher.xml",
+   "res/mipmap-anydpi-v26/ic_launcher.xml",
+   "res/mipmap-anydpi-v26/ic_launcher.xml"
+  ],
+  "label": "LEVQORA",
+  "package": "in.oakcraft.crm",
+  "versionCode": "29940914",
+  "versionName": "1.1.20261205.161",
   "versionNamePattern": null,
   "workflow": null
  }
