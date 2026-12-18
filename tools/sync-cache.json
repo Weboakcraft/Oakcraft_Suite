@@ -109,7 +109,7 @@
   "versionNamePattern": null,
   "workflow": null
  },
- "835672842": {
+ "899819800": {
   "iconPaths": [
    "res/mipmap-anydpi-v26/ic_launcher.xml",
    "res/mipmap-anydpi-v26/ic_launcher.xml",
@@ -118,8 +118,8 @@
   ],
   "label": "LEVQORA",
   "package": "in.oakcraft.crm",
-  "versionCode": "29940914",
-  "versionName": "1.1.20261205.161",
+  "versionCode": "29959621",
+  "versionName": "1.1.20261218.162",
   "versionNamePattern": null,
   "workflow": null
  }
